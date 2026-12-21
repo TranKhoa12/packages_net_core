@@ -6,7 +6,9 @@ Cách A: Dùng dòng lệnh (CLI)
 Mở terminal tại thư mục chứa file .csproj của dự án và chạy:
 
 dotnet add package Microsoft.EntityFrameworkCore --source C:\LocalNuget
+
 dotnet add package Microsoft.EntityFrameworkCore.SqlServer --source C:\LocalNuget
+
 dotnet add package Microsoft.EntityFrameworkCore.Tools --source C:\LocalNuget
 
 Cách B: Dùng giao diện Visual Studio
